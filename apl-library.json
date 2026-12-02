@@ -1,0 +1,20 @@
+{
+  "name": "cloudflare",
+  "package": "cloudflare",
+  "version": "1.0.0",
+  "title": "مكتبة cloudflare — كلاودفلير للغة APL",
+  "description": "كلاودفلير. كلمات عربية للغة APL تلف حزمة cloudflare.",
+  "entry": "cloudflare_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cloudflare"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cloudflare"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cloudflare"
+}
